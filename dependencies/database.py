@@ -1,4 +1,3 @@
-import os
 from collections.abc import AsyncGenerator
 from typing import Annotated
 
@@ -6,7 +5,7 @@ from fastapi import Depends
 from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
 from sqlmodel.ext.asyncio.session import AsyncSession
 
-DB_URL = os.environ["DB_URL"]
+from config import DB_URL
 
 _engine = create_async_engine(DB_URL)
 _AsyncSessionLocal = async_sessionmaker(_engine, class_=AsyncSession, expire_on_commit=False)

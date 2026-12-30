@@ -11,7 +11,10 @@ dependencies = [
     "alembic>=1.20.1",
     "fastapi>=0.170.6",
     "psycopg[binary]>=3.3.11",
+    "pwdlib[argon2]>=0.4.2",
+    "pydantic[email]>=2.14.4",
     "python-dotenv>=1.2.5",
+    "sqlalchemy[asyncio]>=2.1.10",
     "sqlmodel>=0.0.63",
     "uvicorn>=0.58.0",
 ]

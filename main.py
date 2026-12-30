@@ -1,5 +1,6 @@
-from dotenv import load_dotenv
 from fastapi import FastAPI
 
-load_dotenv()
+from routers.users import router as users_router
+
 app = FastAPI()
+app.include_router(users_router)
