@@ -7,4 +7,7 @@ authors = [
     { name = "ngothikimoanh", email = "ntkoanh.orin@outlook.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi>=0.170.6",
+    "uvicorn>=0.58.0",
+]
